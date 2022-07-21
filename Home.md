@@ -2,10 +2,9 @@
 # Introduction
 This is my first repo made for demo purpose.
 I am trying my best to explore wiki.
-#About Repository
+##About Repository
 When and why this repo was created.
-#About me
-___
+##About me
 Harry here, exploring how to make new wiki page a GitHub repository.
 
 

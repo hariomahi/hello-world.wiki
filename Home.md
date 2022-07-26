@@ -13,7 +13,7 @@ Harry here, exploring how to make new wiki page a GitHub repository.
 #Search engine
 [Google](https://www.google.com/)
 
-![Accenture Innovation Hub Bengaluru](google.com/search?q=accenture+bangalore+office&rlz=1C1GCEB_enIN959IN959&sxsrf=ALiCzsYk3xf4zNqxDy9U01bS876bW9Ej_A:1658822521214&source=lnms&tbm=isch&sa=X&ved=2ahUKEwiW-_y4i5b5AhUeaGwGHWOeCU8Q_AUoAXoECAEQAw&biw=1280&bih=609&dpr=1.5#imgrc=fjFrJsjSpJZ4UM)
+![Accenture Innovation Hub Bengaluru](https://images.app.goo.gl/Wuyv6Gg4ecBJ5nuA8)
 
 
 # Disclaimer
